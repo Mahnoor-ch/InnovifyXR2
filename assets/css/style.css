@@ -123,6 +123,31 @@ header nav ul li .dropdown-menu li a:hover {  background: #27268a;  color: #fff;
 ============================= */
 header nav ul li a.active {
 color: #0B61D6;font-weight: 600; border-bottom: 2px solid #0B61D6;}
+/* Default: desktop view */
+.header-right .cta-small {
+  display: inline-block; /* show CTA button */
+}
+
+.header-right .nav-toggle {
+  display: none; /* hide toggle on desktop */
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .header-right .cta-small {
+    display: none; /* hide CTA button on mobile */
+  }
+
+  .header-right .nav-toggle {
+    display: inline-block; /* show toggle on mobile */
+  }
+  
+  /* Optional: make toggle bigger for easy tap */
+  .nav-toggle {
+    font-size: 1.5rem;
+    padding: 0.5rem 1rem;
+  }
+}
 
 /* ========== HERO SECTION ========== */
 body.home-page .hero {
